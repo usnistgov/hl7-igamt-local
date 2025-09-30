@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"ad70f4e5311145f7b8dcdd83709b96f8","collectionName":"entityChangeDomain","type":"collection"}

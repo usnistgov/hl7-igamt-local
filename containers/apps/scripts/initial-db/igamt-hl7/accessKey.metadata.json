@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"token":{"$numberInt":"1"}},"name":"token","unique":true},{"v":{"$numberInt":"2"},"key":{"username":{"$numberInt":"1"}},"name":"username"}],"uuid":"bc748cf893b843ceb0a4cc7fdc8988b3","collectionName":"accessKey","type":"collection"}
